@@ -5,7 +5,8 @@
    <br>
 <br>
    <br>
-   <form action="/api/led" method="POST">
+   <form action="https://api.particle.io/v1/devices/YOUR_DEVICE_ID/led" method="POST">
+     <input type="hidden" name="access_token" value="YOUR_LOCAL_TOKEN">
      Tell which light to flash!<br>
     <br>
      <p>Select the colour of the light:</p>
